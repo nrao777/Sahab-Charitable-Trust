@@ -1,0 +1,154 @@
+<% layout("/layouts/boilerplate") %>
+
+<style>
+  .carousel {
+  height: 400px; /* Adjust this value as needed */
+}
+
+.carousel-inner {
+  height: 100%;
+}
+
+.carousel-item {
+  height: 100%;
+}
+
+.carousel-item img {
+  height: 100% !important;
+  width: 100%;
+  object-fit: cover; /* Use 'contain' if you want to see full image with possible letterboxing */
+}
+
+.how-we-serve-section {
+  text-align: center;
+  padding: 60px 20px 10px 20px;
+}
+
+.how-we-serve-title {
+  font-size: 3.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.how-we-serve-title .highlight {
+  color: #70bf4d;
+}
+
+.section-divider {
+  width: 100px;
+  height: 3px;
+  background: #70bf4d;
+  margin: 0 auto 40px;
+}
+
+.card .card-title {
+  color: #70bf4d !important;
+  font-weight: bold;
+} 
+.trust{
+  color: rgb(0, 0, 0);
+}
+.trust-highlight{
+  color:  #70bf4d ;
+}
+
+</style>
+
+<h1 class="trust" style="text-align: center; margin: 20px 0; width: 100vw;">Sahab <span class=" trust-highlight">Charitable Trust</span></h1>
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000" style="width: 100vw; margin: 0; padding: 0;">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/carousal/Poor-kids.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/carousal/Poor Kids.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/carousal/job Placement.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/carousal/women-empowernment.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+
+<!-- How We Serve Section -->
+<div class="how-we-serve-section">
+  <h1 class="how-we-serve-title">
+    How We <span class="highlight">Serve</span>
+  </h1>
+  <div class="section-divider"></div>
+</div>
+
+
+<!-- Cards Section -->
+<div style="
+  display: flex;
+  gap: 20px;
+  width: 100vw;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px 1vw;
+  margin: 10px 0 0 0;
+  position: relative;
+  left: 0;
+">
+  <div class="card" style="width: 18rem; min-width: 250px;">
+    <img src="/assets/cancer2 -1024x598-Photoroom.png" class="card-img-top" alt="..." style="height: 200px; width: 100%; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title">CANCER CARE</h5>
+      <p class="card-text">"Sahab Charitable Trust provides compassionate counseling and emotional support to cancer patients and their families. We also offer financial assistance for urgent medical needs, including medicines and post-surgery rehabilitation, ensuring patients receive holistic care on their road to recovery."</p>
+      <a href="/listings/cancer-care" class="btn btn-success">Read More</a>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem; min-width: 250px;">
+    <img src="/assets/child education.jpg" class="card-img-top" alt="..." style="height: 200px; width: 100%; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title">CHILD EDUCATION</h5>
+      <p class="card-text">"We are dedicated to reaching out to out-of-school children through initiatives that promote digital literacy and SMART education, improve school facilities, renovate essential infrastructure, and launch adult literacy programs to empower villages and strengthen communities."</p>
+      <a href="/listings/child-education" class="btn btn-success">Read More</a>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem; min-width: 250px;">
+    <img src="/assets/women empowerment.jpg" class="card-img-top" alt="..." style="height: 200px; width: 100%; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title">WOMEN EMPOWERMENT</h5>
+      <p class="card-text">"SCT is committed to empowering women by enhancing their skills, providing education and financial support, fostering leadership, and creating opportunities for economic independence and social equality & self-reliant members of their communities and uplifts women's contributions to society."</p>
+      <a href="/listings/women-empowerment" class="btn btn-success">Read More</a>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem; min-width: 250px;">
+    <img src="/assets/job placement.jpg" class="card-img-top" alt="..." style="height: 200px; width: 100%; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title">JOB PLACEMENT</h5>
+      <p class="card-text">"SCT provides job placement support, enabling individuals to earn daily wages, fostering independence and self-sufficiency. Through skill development, counseling, we empower beneficiaries to become confident, self-reliant contributors to their families and communities, promoting economic growth."</p>
+      <a href="/listings/job-placement" class="btn btn-success">Read More</a>
+    </div>
+  </div>
+</div>
+
+
+<div style="background: #70bf4d; color: #fff; font-size: 2rem; font-style: italic; padding: 40px 0; text-align: center; margin: 40px -15px;">
+  Not all of us can do great things. But we can do small things with great love." - Mother Teresa
+</div>
+
+<div class="row my-5" style="margin: 0 10px 0 10px;">
+  <div class="col-md-6">
+    <h2 style="font-weight: 700;">Why To Join</h2>
+    <h1 style="color: #70bf4d; font-size: 3rem; font-weight: bold;">
+      Your Support Can Make A <br>Huge Difference
+    </h1>
+  </div>
+  <div class="col-md-6">
+    <p style="font-size: 18px; color: #6e6e6e;">
+      The most valuable commodity of all is time and your time and skill is one of the most valuable things you can contribute for our organization. Fill up our volunteer registration form and you will be provided with a receipt to collect donations on the behalf of Sahab Charitable Trust for the welfare of the society. Additionally, you will also receive an NGO volunteer certificate for your services.
+      <br><br>
+      So, what are you waiting for? Join us today, in any way you feel you can help Sahab Charitable Trust reach its goal and make a better future for our society.
+    </p>
+  </div>
+</div>

@@ -1,0 +1,102 @@
+<% layout("/layouts/boilerplate") %>
+   
+<style>
+    body {
+    background: #fff;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.header-section {
+    position: relative;
+    width: 100%;
+    background: url('/carousal/Poor-kids.jpg') center/cover no-repeat; /* Set your actual image path */
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-overlay {
+    width: 100%;
+    background: rgba(50, 50, 50, 0.48);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title {
+    color: #fff;
+    font-size: 2.8em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+    margin-top: 0;
+}
+
+.breadcrumb {
+    color: #fff;
+    font-size: 1.23em;
+    opacity: 0.85;
+}
+
+.care-main {
+    background: #fff;
+    padding: 55px 0;
+    min-height: 480px;
+}
+
+.care-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.care-content p {
+    color: #555;
+    font-size: 1.12em;
+    line-height: 1.85;
+    margin-bottom: 26px;
+}
+
+@media (max-width: 900px) {
+    .header-section {
+        height: 140px;
+    }
+    .care-content {
+        width: 98%;
+    }
+    .header-title {
+        font-size: 1.55em;
+    }
+}
+
+</style>   
+
+<header class="header-section">
+        <div class="header-overlay">
+            <h1 class="header-title">Cancer Care</h1>
+            <div class="breadcrumb"><a href="/">Home </a>  &nbsp;/&nbsp; Cancer Care</div>
+        </div>
+    </header>
+    <main class="care-main">
+        <div class="care-content">
+            <p>
+                In 2022, over 14,61,000 new cancer cases were reported in India and over 8,08,000 people died due to the disease. According to the World Health Organisation, between 30% – 50% of cancer deaths could be prevented by modifying or avoiding key risk factors, and implementing existing evidence-based prevention strategies. We believe that the key to saving more lives from cancer lies in educating people about cancer prevention techniques, the importance of getting screened regularly for cancer and the signs & symptoms of cancer. Moreover, in the social and cultural context of India, it is also important to demystify and destigmatise it, through long-term awareness programs.
+            </p>
+            <p>
+                Sahab Charitable Trust will pilot With its initial efforts on India. The knowledge that we gain from this pilot phase will allow us expand Trust initiatives in surrounding countries, regions and, as quickly as possible, the rest of the world.
+            </p>
+            <p>
+                In radiotherapy, patient outcomes depend on how clinicians use their equipment and techniques. Unfortunately, there is a large knowledge gap in many countries. Some hospitals do have advanced treatment systems yet lack the expertise required to use them to their full potential and with the highest safety.
+            </p>
+            <p>
+                The lack of cancer centers, equipment and trained staff is a significant burden in many developing countries. In some cases there is not one facility in an entire region or there are only a few doctors in a whole country. The Sahab Charitable Trust will work to develop new tools and models to scale up cancer care infrastructure. For example, by building a network of experts from more developed countries to provide services such as a second opinion and remote support, we can dramatically improve the volume of patients treated and the quality of care.
+            </p>
+            <p>
+                In collaboration with other NGOs and local governments, the Foundation will develop awareness and prevention initiatives. We know that the odds of surviving cancer are much greater when we diagnose and treat early. Therefore, early screening, detection and treatment are key. For example, we can prevent, treat and cure cervical cancer through vaccinations and early treatment. Radiotherapy techniques such as brachytherapy are very effective to treat early-stage patients. However, in India, cervical cancer still ranks as a leading cause of cancer death. We will strive to better educate policymakers, healthcare providers and the general public. The Sahab Charitable Trust is developing partnerships and programs to join the fight to end this life-threatening cancer in India.
+            </p>
+        </div>
+    </main>

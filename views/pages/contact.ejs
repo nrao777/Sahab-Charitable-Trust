@@ -1,0 +1,269 @@
+<% layout("/layouts/boilerplate") %>
+
+<style>
+    body {
+    background: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.header-section {
+    position: relative;
+    width: 100%;
+    background: url('/carousal/Poor-kids.jpg') center/cover no-repeat; /* Set your image path */
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-overlay {
+    width: 100%;
+    background: rgba(50, 50, 50, 0.48);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title {
+    color: #fff;
+    font-size: 2.8em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+    margin-top: 0;
+}
+
+.breadcrumb {
+    color: #fff;
+    font-size: 1.22em;
+    opacity: 0.85;
+}
+
+.contact-main {
+    background: #fff;
+    padding: 35px 0 45px 0;
+    min-height: 480px;
+}
+
+.contact-content {
+    width: 97%;
+    max-width: 1700px;
+    margin: 0 auto;
+}
+
+.map-frame {
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 11px;
+    overflow: hidden;
+    box-shadow: 0 1px 8px rgba(60,85,60,0.06);
+}
+
+.map-frame iframe {
+    width: 100%;
+    min-height: 450px;
+    border: none;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .header-section {
+        height: 130px;
+    }
+    .contact-content {
+        width: 99%;
+    }
+    .header-title {
+        font-size: 1.3em;
+    }
+    .map-frame {
+        border-radius: 7px;
+    }
+    .map-frame iframe {
+        min-height: 250px;
+    }
+}
+
+
+
+
+.contact-wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    width: 92%;
+    max-width: 1600px;
+    margin: 40px auto;
+}
+
+/* Left Side: Form */
+.contact-form {
+    flex: 2;
+}
+.contact-form h2 {
+    font-size: 2em;
+    font-weight: 400;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+.form-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 24px;
+}
+.form-input {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #e5e5e5;
+    background: #f6f6f6;
+    font-size: 18px;
+    border-radius: 0;
+    outline: none;
+}
+.form-textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 16px;
+    border: 2px solid #e5e5e5;
+    background: #f6f6f6;
+    font-size: 18px;
+    border-radius: 0;
+    outline: none;
+    resize: none;
+}
+.right-align {
+    justify-content: flex-end;
+}
+.form-button {
+    background: #60bb46;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    padding: 14px 38px;
+    font-size: 18px;
+    border-radius: 0;
+    cursor: pointer;
+    min-width: 170px;
+    min-height: 50px;
+    transition: background 0.2s;
+}
+
+/* Right Side: Info */
+.contact-info {
+    flex: 1;
+    padding-left: 40px;
+}
+.contact-info h2 {
+    font-size: 2em;
+    font-weight: 400;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+    font-size: 17px;
+    color: #555;
+}
+.icon {
+    font-size: 1.3em;
+    color: #60bb46;
+    min-width: 24px;
+}
+.contact-info strong {
+    font-weight: bold;
+    color: #222;
+}
+.contact-info a {
+    color: #60bb46;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .contact-wrap {
+        flex-direction: column;
+        gap: 0;
+    }
+    .contact-info {
+        padding-left: 0;
+        margin-top: 50px;
+    }
+}
+
+</style>
+
+
+
+ <header class="header-section">
+        <div class="header-overlay">
+            <h1 class="header-title">Contact</h1>
+            <div class="breadcrumb"><a href="/">Home </a> &nbsp;/&nbsp; Contact</div>
+        </div>
+    </header>
+    <main class="contact-main">
+        <div class="contact-content">
+            <div class="map-frame">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14012.324211911847!2d77.20120457944664!3d28.54806865799367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce25114217ee1%3A0x83d7c27df7eaa4e2!2sShubh%20Lagan-Matrimonial%20Company%20In%20South%20Delhi!5e0!3m2!1sen!2sin!4v1694164958595!5m2!1sen!2sin"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </main>
+
+
+
+ <div class="contact-wrap">
+        <div class="contact-form">
+            <h2>SEND US MESSAGE</h2>
+            <form action="/listings/contact" method="POST">
+                <div class="form-row">
+                    <input type="text" placeholder="Your Name" class="form-input">
+                    <input type="email" placeholder="Email Address" class="form-input">
+                    <input type="text" placeholder="Contact Number" class="form-input">
+                </div>
+                <div class="form-row">
+                    <textarea placeholder="Message" class="form-textarea"></textarea>
+                </div>
+                <div class="form-row right-align">
+                    <button type="submit" class="form-button">CONTACT US</button>
+                </div>
+            </form>
+        </div>
+        <div class="contact-info">
+            <h2>CONTACT INFO</h2>
+            <ul>
+                <li>
+                    <span class="icon">&#128205;</span>
+                    <span>
+                        <strong>Sahab Charitable Trust</strong><br>
+                        Office No. 10-12, Plot No. 6,<br>
+                        1st Floor, Block 1,<br>
+                        WHS Kirti Nagar<br>
+                        Industrial Area,<br>
+                        New Delhi 110015
+                    </span>
+                </li>
+                <li>
+                    <span class="icon">&#128241;</span>
+                    <span>+91 99900 67766</span>
+                </li>
+                <li>
+                    <span class="icon">&#9993;</span>
+                    <span>info@sahabcharitabletrust.org</span>
+                </li>
+            </ul>
+        </div>
+    </div>

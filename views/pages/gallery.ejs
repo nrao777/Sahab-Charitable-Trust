@@ -1,0 +1,92 @@
+<% layout("/layouts/boilerplate") %>
+
+<style>
+    body {
+    background: #fff;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* extra */
+
+.header-section {
+    position: relative;
+    width: 100%;
+    background: url('/carousal/Poor-kids.jpg') center/cover no-repeat; /* Use your header image path */
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-overlay {
+    width: 100%;
+    background: rgba(50, 50, 50, 0.48);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title {
+    color: #fff;
+    font-size: 2.8em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+    margin-top: 0;
+}
+
+.breadcrumb {
+    color: #fff;
+    font-size: 1.24em;
+    opacity: 0.85;
+}
+
+
+
+.gallery-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 40px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(60,85,60,0.09);
+    background: #fafafa;
+    display: block;
+}
+</style>
+
+<header class="header-section">
+        <div class="header-overlay">
+            <h1 class="header-title">Gallery</h1>
+            <div class="breadcrumb"><a href="/">Home </a> &nbsp;/&nbsp; Gallery</div>
+        </div>
+    </header>
+
+
+ <div class="gallery-container">
+        <div class="gallery-grid">
+            <img src="/gallery/ed8e39d0e143c25403201fcfc0239142.jpg" alt="Gallery Image">
+            <img src="/gallery/356611ccdb7137b844ebe56e45bad4fe.jpg" alt="Gallery Image">
+            <img src="/gallery/3881c7e21b233094571a29e0b4be911a (1).jpg" alt="Gallery Image">
+            <img src="/gallery/3c5ca70f663eec06479d9e0f949fbf97.jpg" alt="Gallery Image">
+            <img src="/gallery/7499923d2252d0900c5b6e2e31067b37.jpg" alt="Gallery Image">
+            <img src="/gallery/b5eddf9e5483aa17b926b2e1ce375af7.jpg" alt="Gallery Image">
+            <img src="/gallery/91009f89b475188fb48b8001527f8925.jpg" alt="Gallery Image">
+            <img src="/gallery/a18738926641661b454e3b8e33c7dda3.jpg" alt="Gallery Image">
+            <img src="/gallery/1ac04f03087d70ca4677200568c1e50c.jpg"alt="Gallery Image">
+        </div>
+    </div>

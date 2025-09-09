@@ -1,0 +1,441 @@
+<% layout("/layouts/boilerplate") %>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header Section */
+        .header-section {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('/carousal/Poor-kids.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .header-content {
+            text-align: center;
+        }
+
+        .header-title {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .breadcrumb {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .breadcrumb a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .donation-title {
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #333;
+        }
+
+        .highlight-green {
+            color: #60bb46;
+            font-weight: 600;
+        }
+
+        .donation-intro {
+            font-size: 1.1rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #666;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Donation Form Container */
+        .donation-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .donation-info {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .donation-info h3 {
+            color: #60bb46;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .donation-info p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .donation-methods {
+            margin-top: 2rem;
+        }
+
+        .upi-section {
+            background: #e8f5e9;
+            border: 2px dashed #60bb46;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        .upi-id {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #2e7d32;
+            margin: 0.5rem 0;
+            user-select: all;
+            cursor: pointer;
+        }
+
+        /* Donation Form */
+        .donation-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #60bb46;
+        }
+
+        .amount-buttons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .amount-btn {
+            padding: 0.8rem;
+            border: 2px solid #60bb46;
+            background: white;
+            color: #60bb46;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .amount-btn:hover,
+        .amount-btn.active {
+            background: #60bb46;
+            color: white;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1rem;
+            background: #60bb46;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #4a9e3a;
+        }
+
+        /* Impact Section */
+        .impact-section {
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .impact-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .impact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 4px solid #60bb46;
+        }
+
+        .impact-card h4 {
+            color: #60bb46;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .impact-amount {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-title {
+                font-size: 2.5rem;
+            }
+
+            .donation-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .main-content {
+                padding: 2rem 1rem;
+            }
+
+            .donation-title {
+                font-size: 2rem;
+            }
+
+            .amount-buttons {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header-title {
+                font-size: 2rem;
+            }
+
+            .amount-buttons {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+
+    <!-- Header Section -->
+    <section class="header-section">
+        <div class="header-content">
+            <h1 class="header-title">Donation</h1>
+            <div class="breadcrumb">
+                <a href="/">Home</a> / Donation
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h2 class="donation-title">
+            Support <span class="highlight-green">Sahab Charitable Trust</span>
+        </h2>
+        
+        <p class="donation-intro">
+            Your generous donation helps us continue our mission to uplift communities, provide education, healthcare, and create lasting positive change in the lives of those who need it most. Every contribution, no matter the size, makes a meaningful difference.
+        </p>
+
+        <div class="donation-container">
+            <!-- Donation Information -->
+            <div class="donation-info">
+                <h3>Why Your Donation Matters</h3>
+                <p>
+                    At Sahab Charitable Trust, we believe in transparency and accountability. Your donations directly fund our programs including:
+                </p>
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li>Educational programs for underprivileged children</li>
+                    <li>Healthcare initiatives and medical camps</li>
+                    <li>Women empowerment and skill development</li>
+                    <li>Community development projects</li>
+                    <li>Emergency relief and disaster response</li>
+                </ul>
+
+                <div class="donation-methods">
+                    <h4 style="color: #60bb46; margin-bottom: 1rem;">Quick Payment via UPI</h4>
+                    <div class="upi-section">
+                        <div style="font-weight: 600;">UPI ID</div>
+                        <div class="upi-id" onclick="copyUPI()">9525065911@ybl</div>
+                        <small style="color: #666;">Click to copy UPI ID</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Donation Form -->
+            <div class="donation-form">
+                <h3 style="color: #60bb46; margin-bottom: 1.5rem;">Make a Donation</h3>
+                
+                <form action="/donate" method="POST">
+                    <div class="form-group">
+                        <label for="donorName">Full Name *</label>
+                        <input type="text" id="donorName" name="donorName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorEmail">Email Address *</label>
+                        <input type="email" id="donorEmail" name="donorEmail" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorPhone">Phone Number</label>
+                        <input type="tel" id="donorPhone" name="donorPhone">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Select Donation Amount (₹)</label>
+                        <div class="amount-buttons">
+                            <button type="button" class="amount-btn" onclick="selectAmount(500)">₹ 500</button>
+                            <button type="button" class="amount-btn" onclick="selectAmount(1000)">₹ 1,000</button>
+                            <button type="button" class="amount-btn" onclick="selectAmount(2000)">₹ 2,000</button>
+                            <button type="button" class="amount-btn" onclick="selectAmount(5000)">₹ 5,000</button>
+                            <button type="button" class="amount-btn" onclick="selectAmount(10000)">₹ 10,000</button>
+                            <button type="button" class="amount-btn" onclick="selectCustom()">Custom</button>
+                        </div>
+                        <input type="number" id="customAmount" name="amount" placeholder="Enter custom amount" min="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <input type="text" id="message" name="message" placeholder="Leave a message of support">
+                    </div>
+
+                    <button type="submit" class="submit-btn">Donate Now</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Impact Section -->
+        <section class="impact-section">
+            <h3 style="font-size: 2rem; margin-bottom: 1rem; color: #333;">Your Impact</h3>
+            <p style="color: #666; margin-bottom: 2rem;">See how your donation creates real change</p>
+            
+            <div class="impact-cards">
+                <div class="impact-card">
+                    <h4>₹ 500</h4>
+                    <div class="impact-amount">5 Children</div>
+                    <p>Can provide educational supplies for 5 children for one month</p>
+                </div>
+                <div class="impact-card">
+                    <h4>₹ 1,000</h4>
+                    <div class="impact-amount">2 Families</div>
+                    <p>Can provide nutritious meals for 2 families for one week</p>
+                </div>
+                <div class="impact-card">
+                    <h4>₹ 5,000</h4>
+                    <div class="impact-amount">1 Student</div>
+                    <p>Can sponsor complete education for one student for 3 months</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function selectAmount(amount) {
+            // Remove active class from all buttons
+            document.querySelectorAll('.amount-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+            
+            // Set the amount in the input field
+            document.getElementById('customAmount').value = amount;
+        }
+
+        function selectCustom() {
+            // Remove active class from all buttons
+            document.querySelectorAll('.amount-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Add active class to custom button
+            event.target.classList.add('active');
+            
+            // Clear the input and focus on it
+            const input = document.getElementById('customAmount');
+            input.value = '';
+            input.focus();
+        }
+
+        function copyUPI() {
+            const upiText = '9525065911@ybl';
+            navigator.clipboard.writeText(upiText).then(() => {
+                alert('UPI ID copied to clipboard!');
+            }).catch(() => {
+                alert('Please copy manually: ' + upiText);
+            });
+        }
+
+        // Form validation
+        document.querySelector('form').addEventListener('submit', function(e) {
+            const amount = document.getElementById('customAmount').value;
+            if (!amount || amount <= 0) {
+                e.preventDefault();
+                alert('Please select or enter a valid donation amount');
+                return;
+            }
+        });
+    </script>
+
+

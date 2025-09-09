@@ -1,0 +1,205 @@
+<% layout("/layouts/boilerplate") %>
+
+<style>
+    body {
+    background: #fff;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.header-section {
+    position: relative;
+    width: 100%;
+    background: url('/carousal/Poor-kids.jpg') center/cover no-repeat; /* Use your header image path */
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-overlay {
+    width: 100%;
+    background: rgba(50, 50, 50, 0.48);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title {
+    color: #fff;
+    font-size: 2.8em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+    margin-top: 0;
+}
+
+.breadcrumb {
+    color: #fff;
+    font-size: 1.24em;
+    opacity: 0.85;
+}
+
+.placement-main {
+    background: #fff;
+    padding: 55px 0 45px 0;
+}
+
+.placement-content {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.placement-content section {
+    margin-bottom: 45px;
+}
+
+.placement-heading {
+    font-size: 1.75em;
+    font-weight: 400;
+    margin-bottom: 18px;
+    margin-top: 0;
+    letter-spacing: 1px;
+}
+
+.placement-black {
+    color: #222;
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.placement-green {
+    color: #60bb46;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.placement-section p {
+    color: #444;
+    font-size: 1.13em;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.work-icons-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 32px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.work-icon {
+    text-align: center;
+    width: 140px;
+}
+
+.work-icon img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 8px;
+    background-color: #c9e8bc;
+    border-radius: 50%;
+    padding: 18px;
+}
+
+.work-label {
+    font-size: 1.01em;
+    color: #222;
+    margin-top: 9px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+@media (max-width: 900px) {
+    .header-section {
+        height: 120px;
+    }
+    .placement-content {
+        width: 99%;
+    }
+    .header-title {
+        font-size: 1.2em;
+    }
+    .placement-heading {
+        font-size: 1.07em;
+    }
+    .work-icons-row {
+        gap: 10px;
+        justify-content: flex-start;
+    }
+    .work-icon {
+        width: 89px;
+    }
+    .work-icon img {
+        width: 56px;
+        height: 56px;
+        padding: 8px;
+    }
+}
+
+</style>
+   
+
+<header class="header-section">
+        <div class="header-overlay">
+            <h1 class="header-title">Job Placements</h1>
+            <div class="breadcrumb"><a href="/">Home </a> &nbsp;/&nbsp; Job Placements</div>
+        </div>
+    </header>
+    <main class="placement-main">
+        <div class="placement-content">
+            <section>
+                <p>
+                    The youth comprises over one-third of the Indian population which in turn constitutes a major part of the labour force of the country. A country like India which has a huge young population can reap better benefits from the demographic dividend if its youth are better skilled and employable. It is crucial for the energy of the underprivileged youth to be channelized properly with proper direction to aid economic growth and nation building.
+                </p>
+            </section>
+            <section class="placement-section">
+                <h2 class="placement-heading">
+                    <span class="placement-black">WHAT</span> <span class="placement-green">WE DO</span>
+                </h2>
+                <p>
+                    Sahab Charitable Trust through its Livelihood programme connects the unemployed or underemployed youth from disadvantaged groups and communities with the sectors which have large growth potential in terms of revenue generation and employability. The staggering youth population underutilised in the job market because of a lack of requisite qualifications and training are upskilled, uplifted, and mainstreamed to become a part of the country's growth story. The livelihood programme aims to complement the government's vision and efforts under the Skill India mission, and is aligned with the Sustainable Development Goals.
+                </p>
+            </section>
+            <section class="placement-section">
+                <h2 class="placement-heading">
+                    <span class="placement-black">HOW</span> <span class="placement-green">WE WORK</span>
+                </h2>
+                <div class="work-icons-row">
+                    <div class="work-icon">
+                        <img src="/job/mobilisation.png" alt="Mobilisation">
+                        <div class="work-label">Mobilisation</div>
+                    </div>
+                    <div class="work-icon">
+                        <img src="/job/enrolment.png" alt="Enrolment">
+                        <div class="work-label">Enrolment</div>
+                    </div>
+                    <div class="work-icon">
+                        <img src="/job/livelihood.png" alt="Livelihood Skills Training">
+                        <div class="work-label">Livelihood Skills</div>
+                    </div>
+                    <div class="work-icon">
+                        <img src="/job/industry-exposer.png" alt="Industry Exposure">
+                        <div class="work-label">Industry Exposure</div>
+                    </div>
+                    <div class="work-icon">
+                        <img src="/job/career.png" alt="Career Counseling">
+                        <div class="work-label">Career Counseling</div>
+                    </div>
+                    <div class="work-icon">
+                        <img src="/job/placement-support.png" alt="Placement Support">
+                        <div class="work-label">Placement Support</div>
+                    </div>
+                    <div class="work-icon">
+                        <img src="/job/post-placement.png" alt="Post-Placement Support">
+                        <div class="work-label">Post-Placement Support</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
