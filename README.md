@@ -126,6 +126,13 @@ Server will start on **http://localhost:8080**
 > ⚠️ **Tip:** Add `node_modules/` to your `.gitignore` file to avoid pushing it to GitHub.
 
 ---
+## 👨‍💻 Author
+
+**Nitesh Yadav**
+
+- GitHub: [@nrao777](https://github.com/nrao777)
+
+---
 
 ## 📄 License
 
